@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Spoofing Final Dataset
+Generated: 2025-11-05 07:30:57
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.283485
+  2. srate: 0.120420
+  3. header_length: 0.082616
+  4. flow_duration: 0.068057
+  5. https: 0.060847
+  6. duration: 0.059041
+  7. rst_count: 0.057271
+  8. urg_count: 0.055244
+  9. avg: 0.052999
+  10. weight: 0.048271
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. number: 0.567201
+  2. iat: 0.290239
+  3. https: 0.055895
+  4. http: 0.036893
+  5. tcp: 0.009698
+  6. header_length: 0.008970
+  7. srate: 0.007624
+  8. duration: 0.004506
+  9. flow_duration: 0.004441
+  10. urg_count: 0.004216
+

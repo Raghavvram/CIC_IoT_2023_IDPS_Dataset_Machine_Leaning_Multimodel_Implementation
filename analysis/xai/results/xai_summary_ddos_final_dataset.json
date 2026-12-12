@@ -1,0 +1,784 @@
+{
+  "dataset": "Ddos Final Dataset",
+  "timestamp": "2025-11-05 08:33:46",
+  "data_analysis": {},
+  "model_evaluations": {
+    "RandomForest": {
+      "feature_importance": [
+        {
+          "feature": "iat",
+          "importance": 0.13538225963225986
+        },
+        {
+          "feature": "avg",
+          "importance": 0.09767884658016815
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.07783100391510633
+        },
+        {
+          "feature": "tot_sum",
+          "importance": 0.053352927806590046
+        },
+        {
+          "feature": "ack_count",
+          "importance": 0.04291156870660652
+        },
+        {
+          "feature": "tcp",
+          "importance": 0.04071455361329008
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.039001487746547395
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.03594377167265292
+        },
+        {
+          "feature": "std",
+          "importance": 0.03513543251343499
+        },
+        {
+          "feature": "min",
+          "importance": 0.03439577896513839
+        },
+        {
+          "feature": "icmp",
+          "importance": 0.03435796823933516
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.03352198569029558
+        },
+        {
+          "feature": "urg_count",
+          "importance": 0.030591171521451
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.028875816341629168
+        },
+        {
+          "feature": "rate",
+          "importance": 0.028076068636830664
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.02610930221649386
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.025619574896152193
+        },
+        {
+          "feature": "tot_size",
+          "importance": 0.025458495959964557
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.023907259386032668
+        },
+        {
+          "feature": "max",
+          "importance": 0.02365096961541333
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.020935242791130185
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.020061483253781973
+        },
+        {
+          "feature": "radius",
+          "importance": 0.01771129133081168
+        },
+        {
+          "feature": "srate",
+          "importance": 0.016687337149162654
+        },
+        {
+          "feature": "variance",
+          "importance": 0.01403866273455932
+        },
+        {
+          "feature": "udp",
+          "importance": 0.009228570071532624
+        },
+        {
+          "feature": "magnitude",
+          "importance": 0.007996954102983473
+        },
+        {
+          "feature": "duration",
+          "importance": 0.0069525427753439435
+        },
+        {
+          "feature": "fin_count",
+          "importance": 0.005299797993265972
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 0.005154158755838368
+        },
+        {
+          "feature": "http",
+          "importance": 0.0024894154059675955
+        },
+        {
+          "feature": "https",
+          "importance": 0.0004668448296236666
+        },
+        {
+          "feature": "weight",
+          "importance": 0.00046145515060570265
+        },
+        {
+          "feature": "number",
+          "importance": 0.0
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.0
+        },
+        {
+          "feature": "llc",
+          "importance": 0.0
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.0
+        },
+        {
+          "feature": "arp",
+          "importance": 0.0
+        },
+        {
+          "feature": "dhcp",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        },
+        {
+          "feature": "ssh",
+          "importance": 0.0
+        },
+        {
+          "feature": "telnet",
+          "importance": 0.0
+        },
+        {
+          "feature": "dns",
+          "importance": 0.0
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ece_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "drate",
+          "importance": 0.0
+        },
+        {
+          "feature": "grouplabel",
+          "importance": 0.0
+        }
+      ],
+      "shap_importance": [
+        {
+          "feature": "syn_count",
+          "importance": 0.033615477246348745
+        },
+        {
+          "feature": "srate",
+          "importance": 0.023416666872799398
+        },
+        {
+          "feature": "udp",
+          "importance": 0.020217416752129794
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.019566667540930213
+        },
+        {
+          "feature": "rate",
+          "importance": 0.014543487565824763
+        },
+        {
+          "feature": "arp",
+          "importance": 0.013833333710208536
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.011328429016284645
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.009422222460852937
+        },
+        {
+          "feature": "ssh",
+          "importance": 0.008906963088666089
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.007998777319444343
+        },
+        {
+          "feature": "http",
+          "importance": 0.007758333678066265
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.007557143224403262
+        },
+        {
+          "feature": "dns",
+          "importance": 0.0066471890022512525
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 0.0050078010372817516
+        },
+        {
+          "feature": "ece_flag_number",
+          "importance": 0.003955952453543432
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.0032808310951804743
+        },
+        {
+          "feature": "variance",
+          "importance": 0.0025154762211604975
+        },
+        {
+          "feature": "fin_count",
+          "importance": 0.001834093270590529
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.001657262029184494
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.0014555555814877153
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0012536156305577605
+        },
+        {
+          "feature": "https",
+          "importance": 0.0012370238348376006
+        },
+        {
+          "feature": "radius",
+          "importance": 0.001198809546767734
+        },
+        {
+          "feature": "std",
+          "importance": 0.0011428572214208543
+        },
+        {
+          "feature": "number",
+          "importance": 0.0007940476146177388
+        },
+        {
+          "feature": "duration",
+          "importance": 0.0007925926317693666
+        },
+        {
+          "feature": "grouplabel",
+          "importance": 0.0007500000484287739
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.00042738097778055817
+        },
+        {
+          "feature": "dhcp",
+          "importance": 0.0003988095515524037
+        },
+        {
+          "feature": "tot_sum",
+          "importance": 0.0002952381159411743
+        },
+        {
+          "feature": "magnitude",
+          "importance": 0.0002952381095383316
+        },
+        {
+          "feature": "iat",
+          "importance": 0.0002940476406365633
+        },
+        {
+          "feature": "llc",
+          "importance": 0.0002880952635314316
+        },
+        {
+          "feature": "max",
+          "importance": 0.00023434358648955823
+        },
+        {
+          "feature": "icmp",
+          "importance": 0.00018809526285622268
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.00018373015162069352
+        },
+        {
+          "feature": "avg",
+          "importance": 0.00012261905707418918
+        },
+        {
+          "feature": "telnet",
+          "importance": 5.714286002330482e-05
+        },
+        {
+          "feature": "min",
+          "importance": 5.714286002330482e-05
+        },
+        {
+          "feature": "urg_count",
+          "importance": 4.64285709313117e-05
+        },
+        {
+          "feature": "drate",
+          "importance": 3.2203822629526255e-05
+        },
+        {
+          "feature": "weight",
+          "importance": 1.6666668234393e-05
+        },
+        {
+          "feature": "tot_size",
+          "importance": 0.0
+        },
+        {
+          "feature": "ack_count",
+          "importance": 0.0
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.0
+        },
+        {
+          "feature": "tcp",
+          "importance": 0.0
+        }
+      ]
+    },
+    "XGBoost": {
+      "feature_importance": [
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.13416416943073273
+        },
+        {
+          "feature": "http",
+          "importance": 0.12665364146232605
+        },
+        {
+          "feature": "udp",
+          "importance": 0.11449147760868073
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.10599756240844727
+        },
+        {
+          "feature": "icmp",
+          "importance": 0.07777320593595505
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.072017602622509
+        },
+        {
+          "feature": "min",
+          "importance": 0.05752106383442879
+        },
+        {
+          "feature": "tot_size",
+          "importance": 0.05384579673409462
+        },
+        {
+          "feature": "urg_count",
+          "importance": 0.048589181154966354
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.037597741931676865
+        },
+        {
+          "feature": "iat",
+          "importance": 0.035252295434474945
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.033234186470508575
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.027327146381139755
+        },
+        {
+          "feature": "tot_sum",
+          "importance": 0.02242157980799675
+        },
+        {
+          "feature": "ack_count",
+          "importance": 0.022225750610232353
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.009316070936620235
+        },
+        {
+          "feature": "std",
+          "importance": 0.006696851458400488
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.004810800775885582
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.0032586632296442986
+        },
+        {
+          "feature": "rate",
+          "importance": 0.002093964722007513
+        },
+        {
+          "feature": "variance",
+          "importance": 0.0015196227468550205
+        },
+        {
+          "feature": "max",
+          "importance": 0.0011390935396775603
+        },
+        {
+          "feature": "duration",
+          "importance": 0.0009210676653310657
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 0.0008871450554579496
+        },
+        {
+          "feature": "magnitude",
+          "importance": 0.00024424807634204626
+        },
+        {
+          "feature": "number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.0
+        },
+        {
+          "feature": "radius",
+          "importance": 0.0
+        },
+        {
+          "feature": "weight",
+          "importance": 0.0
+        },
+        {
+          "feature": "avg",
+          "importance": 0.0
+        },
+        {
+          "feature": "llc",
+          "importance": 0.0
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.0
+        },
+        {
+          "feature": "arp",
+          "importance": 0.0
+        },
+        {
+          "feature": "dhcp",
+          "importance": 0.0
+        },
+        {
+          "feature": "tcp",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        },
+        {
+          "feature": "ssh",
+          "importance": 0.0
+        },
+        {
+          "feature": "telnet",
+          "importance": 0.0
+        },
+        {
+          "feature": "dns",
+          "importance": 0.0
+        },
+        {
+          "feature": "https",
+          "importance": 0.0
+        },
+        {
+          "feature": "fin_count",
+          "importance": 0.0
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ece_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "drate",
+          "importance": 0.0
+        },
+        {
+          "feature": "srate",
+          "importance": 0.0
+        },
+        {
+          "feature": "grouplabel",
+          "importance": 0.0
+        }
+      ],
+      "shap_importance": [
+        {
+          "feature": "ssh",
+          "importance": 0.06474311272750262
+        },
+        {
+          "feature": "ece_flag_number",
+          "importance": 0.05854027147638932
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.034636326976403634
+        },
+        {
+          "feature": "max",
+          "importance": 0.012151455829974058
+        },
+        {
+          "feature": "udp",
+          "importance": 0.011249367295432135
+        },
+        {
+          "feature": "tcp",
+          "importance": 0.005078551284974995
+        },
+        {
+          "feature": "min",
+          "importance": 0.004122411462327993
+        },
+        {
+          "feature": "dhcp",
+          "importance": 0.004007182043658416
+        },
+        {
+          "feature": "tot_sum",
+          "importance": 0.003935420341163499
+        },
+        {
+          "feature": "icmp",
+          "importance": 0.0037784058935012898
+        },
+        {
+          "feature": "arp",
+          "importance": 0.0037725327910434763
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.0037158064556937587
+        },
+        {
+          "feature": "llc",
+          "importance": 0.003685016879399354
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.0035636654498677096
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0024910087375564346
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.002251192386771526
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.002248987496644698
+        },
+        {
+          "feature": "number",
+          "importance": 0.0
+        },
+        {
+          "feature": "weight",
+          "importance": 0.0
+        },
+        {
+          "feature": "variance",
+          "importance": 0.0
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.0
+        },
+        {
+          "feature": "avg",
+          "importance": 0.0
+        },
+        {
+          "feature": "std",
+          "importance": 0.0
+        },
+        {
+          "feature": "tot_size",
+          "importance": 0.0
+        },
+        {
+          "feature": "magnitude",
+          "importance": 0.0
+        },
+        {
+          "feature": "iat",
+          "importance": 0.0
+        },
+        {
+          "feature": "radius",
+          "importance": 0.0
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.0
+        },
+        {
+          "feature": "telnet",
+          "importance": 0.0
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.0
+        },
+        {
+          "feature": "duration",
+          "importance": 0.0
+        },
+        {
+          "feature": "rate",
+          "importance": 0.0
+        },
+        {
+          "feature": "srate",
+          "importance": 0.0
+        },
+        {
+          "feature": "drate",
+          "importance": 0.0
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "psh_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "dns",
+          "importance": 0.0
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ack_count",
+          "importance": 0.0
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.0
+        },
+        {
+          "feature": "fin_count",
+          "importance": 0.0
+        },
+        {
+          "feature": "urg_count",
+          "importance": 0.0
+        },
+        {
+          "feature": "http",
+          "importance": 0.0
+        },
+        {
+          "feature": "https",
+          "importance": 0.0
+        },
+        {
+          "feature": "grouplabel",
+          "importance": 0.0
+        }
+      ]
+    }
+  },
+  "config": {
+    "random_state": 42,
+    "train_size": 0.8,
+    "pso_iterations": 2,
+    "pso_population_size": 5,
+    "xai_enabled": true,
+    "use_shap": true,
+    "use_interpret": true,
+    "use_dalex": false,
+    "save_visualizations": true,
+    "shap_samples": 100,
+    "top_features": 15
+  }
+}

@@ -1,0 +1,14 @@
+[
+    "header_length",
+    "dns",
+    "telnet",
+    "smtp",
+    "udp",
+    "icmp",
+    "ipv",
+    "min",
+    "max",
+    "iat",
+    "weight",
+    "magnitude"
+]

@@ -1,0 +1,188 @@
+{
+  "dataset": "Spoofing Final Dataset",
+  "timestamp": "2025-11-05 07:30:57",
+  "data_analysis": {},
+  "model_evaluations": {
+    "RandomForest": {
+      "feature_importance": [
+        {
+          "feature": "iat",
+          "importance": 0.2834853513365808
+        },
+        {
+          "feature": "srate",
+          "importance": 0.12042005376490893
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.08261552555701887
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.06805745025888042
+        },
+        {
+          "feature": "https",
+          "importance": 0.06084747523279082
+        },
+        {
+          "feature": "duration",
+          "importance": 0.05904135082103559
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.05727093795846694
+        },
+        {
+          "feature": "urg_count",
+          "importance": 0.05524385121964898
+        },
+        {
+          "feature": "avg",
+          "importance": 0.05299931987338289
+        },
+        {
+          "feature": "weight",
+          "importance": 0.04827089456515521
+        },
+        {
+          "feature": "number",
+          "importance": 0.047508153501862174
+        },
+        {
+          "feature": "http",
+          "importance": 0.03638553899412541
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.01897951129996806
+        },
+        {
+          "feature": "tcp",
+          "importance": 0.008819903500182682
+        },
+        {
+          "feature": "fin_count",
+          "importance": 4.427709924284458e-05
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 1.0405016749318349e-05
+        },
+        {
+          "feature": "drate",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.0
+        },
+        {
+          "feature": "ssh",
+          "importance": 0.0
+        }
+      ]
+    },
+    "XGBoost": {
+      "feature_importance": [
+        {
+          "feature": "number",
+          "importance": 0.5672008991241455
+        },
+        {
+          "feature": "iat",
+          "importance": 0.29023876786231995
+        },
+        {
+          "feature": "https",
+          "importance": 0.05589526146650314
+        },
+        {
+          "feature": "http",
+          "importance": 0.036892931908369064
+        },
+        {
+          "feature": "tcp",
+          "importance": 0.009697571396827698
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.008969780057668686
+        },
+        {
+          "feature": "srate",
+          "importance": 0.007624074816703796
+        },
+        {
+          "feature": "duration",
+          "importance": 0.004505922552198172
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.004441211000084877
+        },
+        {
+          "feature": "urg_count",
+          "importance": 0.004215519409626722
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.003815497038885951
+        },
+        {
+          "feature": "avg",
+          "importance": 0.003319790819659829
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.0031827844213694334
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "fin_count",
+          "importance": 0.0
+        },
+        {
+          "feature": "drate",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        },
+        {
+          "feature": "ssh",
+          "importance": 0.0
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.0
+        },
+        {
+          "feature": "weight",
+          "importance": 0.0
+        }
+      ]
+    }
+  },
+  "config": {
+    "random_state": 42,
+    "train_size": 0.8,
+    "pso_iterations": 5,
+    "pso_population_size": 15,
+    "xai_enabled": true,
+    "use_shap": true,
+    "use_interpret": true,
+    "use_dalex": false,
+    "save_visualizations": true,
+    "shap_samples": 100,
+    "top_features": 15
+  }
+}

@@ -1,0 +1,74 @@
+{
+    "RandomForest": {
+        "accuracy": 0.9844142785319256,
+        "f1_macro": 0.9844097229684713,
+        "f1_weighted": 0.9844168242879736,
+        "precision_macro": 0.9843413476997374,
+        "precision_weighted": 0.9845990366401359,
+        "recall_macro": 0.9846579273277697,
+        "recall_weighted": 0.9844142785319256,
+        "cohen_kappa": 0.9688222917655839,
+        "log_loss": 0.060756121565093614,
+        "per_class": {
+            "Recon-HostDiscovery": {
+                "precision": 0.9940119760479041,
+                "recall": 0.9755142017629774,
+                "f1": 0.9846762234305487,
+                "support": 1021
+            },
+            "Recon-PingSweep": {
+                "precision": 0.9746707193515705,
+                "recall": 0.993801652892562,
+                "f1": 0.9841432225063939,
+                "support": 968
+            }
+        },
+        "confusion_matrix": [
+            [
+                996,
+                25
+            ],
+            [
+                6,
+                962
+            ]
+        ],
+        "training_time": 1.0864264965057373
+    },
+    "XGBoost": {
+        "accuracy": 0.9844142785319256,
+        "f1_macro": 0.9844120089646307,
+        "f1_weighted": 0.9844170209257402,
+        "precision_macro": 0.9844508323357168,
+        "precision_weighted": 0.984838302655904,
+        "recall_macro": 0.9847919921321666,
+        "recall_weighted": 0.9844142785319256,
+        "cohen_kappa": 0.9688306449370714,
+        "log_loss": 0.04945900230265189,
+        "per_class": {
+            "Recon-HostDiscovery": {
+                "precision": 0.998991935483871,
+                "recall": 0.970617042115573,
+                "f1": 0.9846000993541977,
+                "support": 1021
+            },
+            "Recon-PingSweep": {
+                "precision": 0.9699097291875627,
+                "recall": 0.9989669421487604,
+                "f1": 0.9842239185750636,
+                "support": 968
+            }
+        },
+        "confusion_matrix": [
+            [
+                991,
+                30
+            ],
+            [
+                1,
+                967
+            ]
+        ],
+        "training_time": 108.99887657165527
+    }
+}

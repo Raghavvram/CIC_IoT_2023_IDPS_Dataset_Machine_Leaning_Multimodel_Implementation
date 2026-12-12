@@ -1,0 +1,5 @@
+logging==0.4.9.6
+requests==2.32.5
+scapy==2.6.1
+statistics==1.0.3.5
+typing==3.10.0.0

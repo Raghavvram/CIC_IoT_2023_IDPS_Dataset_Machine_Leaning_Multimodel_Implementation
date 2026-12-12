@@ -1,0 +1,180 @@
+{
+  "dataset": "Mirai Final Dataset",
+  "timestamp": "2025-11-05 07:28:55",
+  "data_analysis": {},
+  "model_evaluations": {
+    "RandomForest": {
+      "feature_importance": [
+        {
+          "feature": "iat",
+          "importance": 0.41636406558320593
+        },
+        {
+          "feature": "max",
+          "importance": 0.32016728049462173
+        },
+        {
+          "feature": "udp",
+          "importance": 0.18493428089950903
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.06552446528097358
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.007256398344669839
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.0015923056679589193
+        },
+        {
+          "feature": "weight",
+          "importance": 0.0011907887219753212
+        },
+        {
+          "feature": "urg_count",
+          "importance": 0.0010436751345951568
+        },
+        {
+          "feature": "number",
+          "importance": 0.0009950447358829304
+        },
+        {
+          "feature": "ack_count",
+          "importance": 0.0008766118641946756
+        },
+        {
+          "feature": "ipv",
+          "importance": 5.508327241294543e-05
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "drate",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ece_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "grouplabel",
+          "importance": 0.0
+        }
+      ]
+    },
+    "XGBoost": {
+      "feature_importance": [
+        {
+          "feature": "udp",
+          "importance": 0.7118144631385803
+        },
+        {
+          "feature": "max",
+          "importance": 0.1578349471092224
+        },
+        {
+          "feature": "iat",
+          "importance": 0.10664129257202148
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.011774618178606033
+        },
+        {
+          "feature": "weight",
+          "importance": 0.007324530277401209
+        },
+        {
+          "feature": "urg_count",
+          "importance": 0.0016032150015234947
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.0013196300715208054
+        },
+        {
+          "feature": "number",
+          "importance": 0.00081649050116539
+        },
+        {
+          "feature": "ack_count",
+          "importance": 0.0006165570812299848
+        },
+        {
+          "feature": "protocol_type",
+          "importance": 0.00025437906151637435
+        },
+        {
+          "feature": "drate",
+          "importance": 0.0
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        },
+        {
+          "feature": "ece_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "syn_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.0
+        },
+        {
+          "feature": "grouplabel",
+          "importance": 0.0
+        }
+      ]
+    }
+  },
+  "config": {
+    "random_state": 42,
+    "train_size": 0.8,
+    "pso_iterations": 5,
+    "pso_population_size": 15,
+    "xai_enabled": true,
+    "use_shap": true,
+    "use_interpret": true,
+    "use_dalex": false,
+    "save_visualizations": true,
+    "shap_samples": 100,
+    "top_features": 15
+  }
+}

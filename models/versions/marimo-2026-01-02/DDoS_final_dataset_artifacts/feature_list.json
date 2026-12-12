@@ -1,0 +1,22 @@
+[
+    "flow_duration",
+    "protocol_type",
+    "srate",
+    "drate",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "syn_count",
+    "fin_count",
+    "https",
+    "dns",
+    "ssh",
+    "tcp",
+    "arp",
+    "tot_size",
+    "iat",
+    "covariance",
+    "variance",
+    "weight"
+]

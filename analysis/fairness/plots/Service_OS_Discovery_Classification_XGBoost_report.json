@@ -1,0 +1,35 @@
+{
+    "model_name": "Service_OS_Discovery_Classification_XGBoost",
+    "overall_metrics": {
+        "accuracy": 0.857532751091703,
+        "macro_recall": 0.8558055733890704,
+        "macro_precision": 0.8557184308473738,
+        "macro_f1": 0.8557617386346668,
+        "weighted_recall": 0.857532751091703,
+        "weighted_f1": 0.8575414752909989
+    },
+    "per_class_metrics": {
+        "Recon-OSScan": {
+            "true_positive_rate": 0.8713163064833006,
+            "true_negative_rate": 0.8402948402948403,
+            "false_positive_rate": 0.1597051597051597,
+            "false_negative_rate": 0.12868369351669942,
+            "precision": 0.872173058013766,
+            "recall": 0.8713163064833006,
+            "support": 1018
+        },
+        "Recon-PortScan": {
+            "true_positive_rate": 0.8402948402948403,
+            "true_negative_rate": 0.8713163064833006,
+            "false_positive_rate": 0.12868369351669942,
+            "false_negative_rate": 0.1597051597051597,
+            "precision": 0.8392638036809816,
+            "recall": 0.8402948402948403,
+            "support": 814
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.031021466188460356,
+        "recall_disparity": 0.031021466188460356
+    }
+}

@@ -1,0 +1,65 @@
+XAI Analysis Summary Report
+Dataset: Ddos Final Dataset
+Generated: 2025-11-05 08:33:46
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.135382
+  2. avg: 0.097679
+  3. header_length: 0.077831
+  4. tot_sum: 0.053353
+  5. ack_count: 0.042912
+  6. tcp: 0.040715
+  7. flow_duration: 0.039001
+  8. syn_count: 0.035944
+  9. std: 0.035135
+  10. min: 0.034396
+
+- Top 10 Important Features (SHAP):
+  1. syn_count: 0.033615
+  2. srate: 0.023417
+  3. udp: 0.020217
+  4. smtp: 0.019567
+  5. rate: 0.014543
+  6. arp: 0.013833
+  7. header_length: 0.011328
+  8. flow_duration: 0.009422
+  9. ssh: 0.008907
+  10. syn_flag_number: 0.007999
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. fin_flag_number: 0.134164
+  2. http: 0.126654
+  3. udp: 0.114491
+  4. psh_flag_number: 0.105998
+  5. icmp: 0.077773
+  6. syn_flag_number: 0.072018
+  7. min: 0.057521
+  8. tot_size: 0.053846
+  9. urg_count: 0.048589
+  10. rst_count: 0.037598
+
+- Top 10 Important Features (SHAP):
+  1. ssh: 0.064743
+  2. ece_flag_number: 0.058540
+  3. smtp: 0.034636
+  4. max: 0.012151
+  5. udp: 0.011249
+  6. tcp: 0.005079
+  7. min: 0.004122
+  8. dhcp: 0.004007
+  9. tot_sum: 0.003935
+  10. icmp: 0.003778
+

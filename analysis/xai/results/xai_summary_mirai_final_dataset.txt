@@ -1,0 +1,65 @@
+XAI Analysis Summary Report
+Dataset: Mirai Final Dataset
+Generated: 2025-11-05 08:35:18
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.200460
+  2. max: 0.147754
+  3. tot_size: 0.092867
+  4. udp: 0.085831
+  5. tot_sum: 0.083489
+  6. avg: 0.078603
+  7. magnitude: 0.076182
+  8. header_length: 0.066421
+  9. flow_duration: 0.028296
+  10. min: 0.025733
+
+- Top 10 Important Features (SHAP):
+  1. srate: 0.056465
+  2. rate: 0.037962
+  3. duration: 0.018503
+  4. protocol_type: 0.014458
+  5. header_length: 0.014404
+  6. fin_flag_number: 0.008167
+  7. ack_count: 0.008119
+  8. urg_count: 0.007296
+  9. syn_flag_number: 0.005878
+  10. ece_flag_number: 0.004301
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. udp: 0.364545
+  2. iat: 0.338571
+  3. max: 0.243583
+  4. urg_count: 0.010820
+  5. weight: 0.009839
+  6. duration: 0.007575
+  7. flow_duration: 0.004749
+  8. protocol_type: 0.004658
+  9. magnitude: 0.002946
+  10. rate: 0.002671
+
+- Top 10 Important Features (SHAP):
+  1. srate: 0.030395
+  2. duration: 0.029555
+  3. weight: 0.002724
+  4. syn_count: 0.002064
+  5. urg_count: 0.001959
+  6. covariance: 0.001595
+  7. magnitude: 0.001331
+  8. cwr_flag_number: 0.000921
+  9. header_length: 0.000875
+  10. fin_flag_number: 0.000716
+

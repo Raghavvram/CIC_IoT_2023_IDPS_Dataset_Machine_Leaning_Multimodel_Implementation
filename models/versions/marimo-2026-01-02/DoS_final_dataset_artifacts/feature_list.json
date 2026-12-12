@@ -1,0 +1,19 @@
+[
+    "protocol_type",
+    "duration",
+    "drate",
+    "fin_flag_number",
+    "ack_count",
+    "syn_count",
+    "urg_count",
+    "dns",
+    "telnet",
+    "udp",
+    "icmp",
+    "llc",
+    "min",
+    "iat",
+    "covariance",
+    "weight",
+    "magnitude"
+]

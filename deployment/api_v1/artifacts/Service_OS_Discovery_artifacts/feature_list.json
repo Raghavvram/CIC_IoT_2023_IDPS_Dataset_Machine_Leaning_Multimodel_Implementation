@@ -1,0 +1,18 @@
+[
+    "header_length",
+    "fin_flag_number",
+    "psh_flag_number",
+    "cwr_flag_number",
+    "syn_count",
+    "rst_count",
+    "dns",
+    "telnet",
+    "udp",
+    "ipv",
+    "llc",
+    "min",
+    "std",
+    "tot_size",
+    "iat",
+    "variance"
+]

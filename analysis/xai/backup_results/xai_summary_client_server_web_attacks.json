@@ -1,0 +1,156 @@
+{
+  "dataset": "Client Server Web Attacks",
+  "timestamp": "2025-11-05 07:30:28",
+  "data_analysis": {},
+  "model_evaluations": {
+    "RandomForest": {
+      "feature_importance": [
+        {
+          "feature": "iat",
+          "importance": 0.325682387880286
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.1609455278255898
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.09419676920755776
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.09119881997808754
+        },
+        {
+          "feature": "srate",
+          "importance": 0.08488924288620431
+        },
+        {
+          "feature": "std",
+          "importance": 0.08044313685304486
+        },
+        {
+          "feature": "variance",
+          "importance": 0.05260747913502228
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.040276921300040604
+        },
+        {
+          "feature": "number",
+          "importance": 0.037177581862670325
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.018335632433688846
+        },
+        {
+          "feature": "https",
+          "importance": 0.008966110122659092
+        },
+        {
+          "feature": "udp",
+          "importance": 0.004616609180861825
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.0006587158324219765
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 5.065501864894233e-06
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        }
+      ]
+    },
+    "XGBoost": {
+      "feature_importance": [
+        {
+          "feature": "iat",
+          "importance": 0.8918615579605103
+        },
+        {
+          "feature": "number",
+          "importance": 0.02515166997909546
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.016377493739128113
+        },
+        {
+          "feature": "variance",
+          "importance": 0.009440173394978046
+        },
+        {
+          "feature": "flow_duration",
+          "importance": 0.008804196491837502
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.007875430397689342
+        },
+        {
+          "feature": "srate",
+          "importance": 0.007238060235977173
+        },
+        {
+          "feature": "https",
+          "importance": 0.006475136615335941
+        },
+        {
+          "feature": "std",
+          "importance": 0.006210191175341606
+        },
+        {
+          "feature": "covariance",
+          "importance": 0.005993870086967945
+        },
+        {
+          "feature": "ack_flag_number",
+          "importance": 0.005338123068213463
+        },
+        {
+          "feature": "udp",
+          "importance": 0.004897556733340025
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.004336511250585318
+        },
+        {
+          "feature": "rst_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "fin_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "irc",
+          "importance": 0.0
+        }
+      ]
+    }
+  },
+  "config": {
+    "random_state": 42,
+    "train_size": 0.8,
+    "pso_iterations": 5,
+    "pso_population_size": 15,
+    "xai_enabled": true,
+    "use_shap": true,
+    "use_interpret": true,
+    "use_dalex": false,
+    "save_visualizations": true,
+    "shap_samples": 100,
+    "top_features": 15
+  }
+}

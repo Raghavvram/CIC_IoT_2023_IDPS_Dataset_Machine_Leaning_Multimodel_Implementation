@@ -1,0 +1,35 @@
+{
+    "model_name": "Host_Discovery_Classification_XGBoost",
+    "overall_metrics": {
+        "accuracy": 0.9829059829059829,
+        "macro_recall": 0.9832424053553072,
+        "macro_precision": 0.9828994064891864,
+        "macro_f1": 0.9829028323867773,
+        "weighted_recall": 0.9829059829059829,
+        "weighted_f1": 0.9829090167392919
+    },
+    "per_class_metrics": {
+        "Recon-HostDiscovery": {
+            "true_positive_rate": 0.970617042115573,
+            "true_negative_rate": 0.9958677685950413,
+            "false_positive_rate": 0.004132231404958678,
+            "false_negative_rate": 0.029382957884427033,
+            "precision": 0.9959798994974874,
+            "recall": 0.970617042115573,
+            "support": 1021
+        },
+        "Recon-PingSweep": {
+            "true_positive_rate": 0.9958677685950413,
+            "true_negative_rate": 0.970617042115573,
+            "false_positive_rate": 0.029382957884427033,
+            "false_negative_rate": 0.004132231404958678,
+            "precision": 0.9698189134808853,
+            "recall": 0.9958677685950413,
+            "support": 968
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.025250726479468355,
+        "recall_disparity": 0.025250726479468355
+    }
+}

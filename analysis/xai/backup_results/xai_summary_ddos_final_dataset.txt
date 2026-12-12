@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Ddos Final Dataset
+Generated: 2025-11-05 07:30:37
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.313815
+  2. min: 0.129381
+  3. icmp: 0.079899
+  4. syn_flag_number: 0.071201
+  5. variance: 0.062925
+  6. covariance: 0.059245
+  7. ack_flag_number: 0.049559
+  8. urg_count: 0.047954
+  9. psh_flag_number: 0.046222
+  10. tcp: 0.041423
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. udp: 0.384805
+  2. psh_flag_number: 0.248255
+  3. icmp: 0.114739
+  4. syn_flag_number: 0.103535
+  5. min: 0.038549
+  6. iat: 0.038024
+  7. ack_flag_number: 0.037330
+  8. urg_count: 0.028047
+  9. variance: 0.002320
+  10. tcp: 0.001963
+

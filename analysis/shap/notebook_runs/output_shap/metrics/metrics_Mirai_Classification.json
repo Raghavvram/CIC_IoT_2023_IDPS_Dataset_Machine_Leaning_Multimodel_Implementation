@@ -1,0 +1,100 @@
+{
+    "RandomForest": {
+        "accuracy": 0.9996661101836394,
+        "f1_macro": 0.9996700010278791,
+        "f1_weighted": 0.9996661069124876,
+        "precision_macro": 0.9996766892984157,
+        "precision_weighted": 0.9996664340340916,
+        "recall_macro": 0.9996636394214597,
+        "recall_weighted": 0.9996661101836394,
+        "cohen_kappa": 0.9994990238911241,
+        "log_loss": 0.0073607032774530455,
+        "per_class": {
+            "Mirai-greeth_flood": {
+                "precision": 1.0,
+                "recall": 0.9989909182643795,
+                "f1": 0.9994952044422009,
+                "support": 991
+            },
+            "Mirai-greip_flood": {
+                "precision": 0.9990300678952473,
+                "recall": 1.0,
+                "f1": 0.9995147986414362,
+                "support": 1030
+            },
+            "Mirai-udpplain": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 974
+            }
+        },
+        "confusion_matrix": [
+            [
+                990,
+                1,
+                0
+            ],
+            [
+                0,
+                1030,
+                0
+            ],
+            [
+                0,
+                0,
+                974
+            ]
+        ],
+        "training_time": 7.371499538421631
+    },
+    "XGBoost": {
+        "accuracy": 0.9996661101836394,
+        "f1_macro": 0.9996700136362252,
+        "f1_weighted": 0.9996661132911148,
+        "precision_macro": 0.9996639784946236,
+        "precision_weighted": 0.9996664467661156,
+        "recall_macro": 0.9996763754045307,
+        "recall_weighted": 0.9996661101836394,
+        "cohen_kappa": 0.9994990304273362,
+        "log_loss": 0.0008960023943551131,
+        "per_class": {
+            "Mirai-greeth_flood": {
+                "precision": 0.998991935483871,
+                "recall": 1.0,
+                "f1": 0.9994957135653051,
+                "support": 991
+            },
+            "Mirai-greip_flood": {
+                "precision": 1.0,
+                "recall": 0.9990291262135922,
+                "f1": 0.9995143273433705,
+                "support": 1030
+            },
+            "Mirai-udpplain": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 974
+            }
+        },
+        "confusion_matrix": [
+            [
+                991,
+                0,
+                0
+            ],
+            [
+                1,
+                1029,
+                0
+            ],
+            [
+                0,
+                0,
+                974
+            ]
+        ],
+        "training_time": 22.40095281600952
+    }
+}

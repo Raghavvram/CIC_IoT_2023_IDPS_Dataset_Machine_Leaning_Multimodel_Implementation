@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Host Discovery
+Generated: 2025-11-05 07:30:02
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.267599
+  2. flow_duration: 0.126742
+  3. duration: 0.080099
+  4. max: 0.077456
+  5. magnitude: 0.077432
+  6. header_length: 0.053494
+  7. std: 0.052566
+  8. syn_count: 0.047955
+  9. rst_count: 0.039946
+  10. ack_count: 0.039299
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.737361
+  2. syn_flag_number: 0.084575
+  3. magnitude: 0.031251
+  4. weight: 0.023343
+  5. tcp: 0.017213
+  6. flow_duration: 0.015348
+  7. rst_flag_number: 0.015271
+  8. psh_flag_number: 0.012633
+  9. duration: 0.011050
+  10. llc: 0.010163
+

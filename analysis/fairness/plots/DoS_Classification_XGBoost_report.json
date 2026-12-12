@@ -1,0 +1,53 @@
+{
+    "model_name": "DoS_Classification_XGBoost",
+    "overall_metrics": {
+        "accuracy": 1.0,
+        "macro_recall": 1.0,
+        "macro_precision": 1.0,
+        "macro_f1": 1.0,
+        "weighted_recall": 1.0,
+        "weighted_f1": 1.0
+    },
+    "per_class_metrics": {
+        "DoS-HTTP_Flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 987
+        },
+        "DoS-SYN_Flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 995
+        },
+        "DoS-TCP_Flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 1014
+        },
+        "DoS-UDP_Flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 997
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.0,
+        "recall_disparity": 0.0
+    }
+}

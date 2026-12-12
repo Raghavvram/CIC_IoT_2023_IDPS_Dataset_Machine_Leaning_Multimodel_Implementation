@@ -1,0 +1,125 @@
+{
+    "model_name": "DDoS_Classification_RandomForest",
+    "overall_metrics": {
+        "accuracy": 0.9988281576964928,
+        "macro_recall": 0.9988237663982238,
+        "macro_precision": 0.9988346180206417,
+        "macro_f1": 0.9988288151123922,
+        "weighted_recall": 0.9988281576964928,
+        "weighted_f1": 0.9988280284963059
+    },
+    "per_class_metrics": {
+        "DDoS-ACK_Fragmentation": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 0.9999082905355833,
+            "false_positive_rate": 9.170946441672781e-05,
+            "false_negative_rate": 0.0,
+            "precision": 0.9990421455938697,
+            "recall": 1.0,
+            "support": 1043
+        },
+        "DDoS-HTTP_Flood": {
+            "true_positive_rate": 0.9949849548645938,
+            "true_negative_rate": 0.9995433789954338,
+            "false_positive_rate": 0.00045662100456621003,
+            "false_negative_rate": 0.0050150451354062184,
+            "precision": 0.9949849548645938,
+            "recall": 0.9949849548645938,
+            "support": 997
+        },
+        "DDoS-ICMP_Flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 0.9998173349164308,
+            "false_positive_rate": 0.00018266508356927573,
+            "false_negative_rate": 0.0,
+            "precision": 0.998,
+            "recall": 1.0,
+            "support": 998
+        },
+        "DDoS-ICMP_Fragmentation": {
+            "true_positive_rate": 0.9979674796747967,
+            "true_negative_rate": 0.9998175681838912,
+            "false_positive_rate": 0.00018243181610872936,
+            "false_negative_rate": 0.0020325203252032522,
+            "precision": 0.9979674796747967,
+            "recall": 0.9979674796747967,
+            "support": 984
+        },
+        "DDoS-PSHACK_Flood": {
+            "true_positive_rate": 0.9989473684210526,
+            "true_negative_rate": 0.9999090661089388,
+            "false_positive_rate": 9.09338910611985e-05,
+            "false_negative_rate": 0.0010526315789473684,
+            "precision": 0.9989473684210526,
+            "recall": 0.9989473684210526,
+            "support": 950
+        },
+        "DDoS-RSTFINFlood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 0.9999080713366427,
+            "false_positive_rate": 9.192866335723479e-05,
+            "false_negative_rate": 0.0,
+            "precision": 0.9990654205607477,
+            "recall": 1.0,
+            "support": 1069
+        },
+        "DDoS-SYN_Flood": {
+            "true_positive_rate": 0.9989754098360656,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0010245901639344263,
+            "precision": 1.0,
+            "recall": 0.9989754098360656,
+            "support": 976
+        },
+        "DDoS-SlowLoris": {
+            "true_positive_rate": 0.9969574036511156,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0030425963488843813,
+            "precision": 1.0,
+            "recall": 0.9969574036511156,
+            "support": 986
+        },
+        "DDoS-SynonymousIP_Flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 0.9999088007295942,
+            "false_positive_rate": 9.119927040583675e-05,
+            "false_negative_rate": 0.0,
+            "precision": 0.9989827060020345,
+            "recall": 1.0,
+            "support": 982
+        },
+        "DDoS-TCP_Flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 999
+        },
+        "DDoS-UDP_Flood": {
+            "true_positive_rate": 0.9980525803310614,
+            "true_negative_rate": 0.9999084249084249,
+            "false_positive_rate": 9.157509157509158e-05,
+            "false_negative_rate": 0.0019474196689386564,
+            "precision": 0.9990253411306043,
+            "recall": 0.9980525803310614,
+            "support": 1027
+        },
+        "DDoS-UDP_Fragmentation": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 936
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.005015045135406182,
+        "recall_disparity": 0.005015045135406182
+    }
+}

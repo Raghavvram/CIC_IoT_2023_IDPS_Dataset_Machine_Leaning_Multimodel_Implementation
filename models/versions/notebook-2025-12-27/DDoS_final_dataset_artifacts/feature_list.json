@@ -1,0 +1,20 @@
+[
+    "protocol_type",
+    "drate",
+    "syn_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "fin_count",
+    "rst_count",
+    "http",
+    "smtp",
+    "irc",
+    "udp",
+    "dhcp",
+    "tot_sum",
+    "min",
+    "iat",
+    "weight"
+]

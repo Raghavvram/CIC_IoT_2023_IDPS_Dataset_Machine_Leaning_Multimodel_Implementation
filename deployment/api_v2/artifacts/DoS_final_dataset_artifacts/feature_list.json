@@ -1,0 +1,18 @@
+[
+    "header_length",
+    "protocol_type",
+    "drate",
+    "rst_flag_number",
+    "psh_flag_number",
+    "syn_count",
+    "fin_count",
+    "urg_count",
+    "http",
+    "telnet",
+    "smtp",
+    "ssh",
+    "tcp",
+    "arp",
+    "std",
+    "iat"
+]

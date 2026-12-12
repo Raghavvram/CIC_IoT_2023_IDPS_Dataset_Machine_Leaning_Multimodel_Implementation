@@ -1,0 +1,164 @@
+{
+  "dataset": "Dos Final Dataset",
+  "timestamp": "2025-11-05 07:28:49",
+  "data_analysis": {},
+  "model_evaluations": {
+    "RandomForest": {
+      "feature_importance": [
+        {
+          "feature": "iat",
+          "importance": 0.3207849762812633
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.19094997915251452
+        },
+        {
+          "feature": "tcp",
+          "importance": 0.1203241002144491
+        },
+        {
+          "feature": "udp",
+          "importance": 0.10335266469959674
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.07670743936638708
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.06271279912630393
+        },
+        {
+          "feature": "tot_sum",
+          "importance": 0.0568138306271097
+        },
+        {
+          "feature": "max",
+          "importance": 0.03325021468453539
+        },
+        {
+          "feature": "std",
+          "importance": 0.02403056913616356
+        },
+        {
+          "feature": "http",
+          "importance": 0.007428492848279648
+        },
+        {
+          "feature": "duration",
+          "importance": 0.0030163736977506187
+        },
+        {
+          "feature": "weight",
+          "importance": 0.0006285601656465399
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ssh",
+          "importance": 0.0
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.0
+        },
+        {
+          "feature": "telnet",
+          "importance": 0.0
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.0
+        }
+      ]
+    },
+    "XGBoost": {
+      "feature_importance": [
+        {
+          "feature": "tcp",
+          "importance": 0.5068340301513672
+        },
+        {
+          "feature": "rst_count",
+          "importance": 0.23954224586486816
+        },
+        {
+          "feature": "iat",
+          "importance": 0.07518673688173294
+        },
+        {
+          "feature": "max",
+          "importance": 0.07486415654420853
+        },
+        {
+          "feature": "syn_count",
+          "importance": 0.0709916353225708
+        },
+        {
+          "feature": "tot_sum",
+          "importance": 0.01659701205790043
+        },
+        {
+          "feature": "udp",
+          "importance": 0.009907868690788746
+        },
+        {
+          "feature": "weight",
+          "importance": 0.00519897136837244
+        },
+        {
+          "feature": "duration",
+          "importance": 0.00040531373815611005
+        },
+        {
+          "feature": "header_length",
+          "importance": 0.00025323027512058616
+        },
+        {
+          "feature": "std",
+          "importance": 0.00015617365716025233
+        },
+        {
+          "feature": "http",
+          "importance": 6.259230576688424e-05
+        },
+        {
+          "feature": "cwr_flag_number",
+          "importance": 0.0
+        },
+        {
+          "feature": "ssh",
+          "importance": 0.0
+        },
+        {
+          "feature": "smtp",
+          "importance": 0.0
+        },
+        {
+          "feature": "telnet",
+          "importance": 0.0
+        },
+        {
+          "feature": "ipv",
+          "importance": 0.0
+        }
+      ]
+    }
+  },
+  "config": {
+    "random_state": 42,
+    "train_size": 0.8,
+    "pso_iterations": 5,
+    "pso_population_size": 15,
+    "xai_enabled": true,
+    "use_shap": true,
+    "use_interpret": true,
+    "use_dalex": false,
+    "save_visualizations": true,
+    "shap_samples": 100,
+    "top_features": 15
+  }
+}

@@ -1,0 +1,44 @@
+{
+    "model_name": "Injection_Attacks_Classification_XGBoost",
+    "overall_metrics": {
+        "accuracy": 0.8855827134254339,
+        "macro_recall": 0.8870427867615155,
+        "macro_precision": 0.8862229718853598,
+        "macro_f1": 0.8863953824141305,
+        "weighted_recall": 0.8855827134254339,
+        "weighted_f1": 0.8853329395350749
+    },
+    "per_class_metrics": {
+        "CommandInjection": {
+            "true_positive_rate": 0.8396793587174348,
+            "true_negative_rate": 0.9342465753424658,
+            "false_positive_rate": 0.06575342465753424,
+            "false_negative_rate": 0.16032064128256512,
+            "precision": 0.8747390396659708,
+            "recall": 0.8396793587174348,
+            "support": 998
+        },
+        "SqlInjection": {
+            "true_positive_rate": 0.9122609673790776,
+            "true_negative_rate": 0.9586349534643226,
+            "false_positive_rate": 0.04136504653567735,
+            "false_negative_rate": 0.08773903262092239,
+            "precision": 0.9102132435465768,
+            "recall": 0.9122609673790776,
+            "support": 889
+        },
+        "XSS": {
+            "true_positive_rate": 0.9091880341880342,
+            "true_negative_rate": 0.9348171701112877,
+            "false_positive_rate": 0.06518282988871224,
+            "false_negative_rate": 0.09081196581196581,
+            "precision": 0.8737166324435318,
+            "recall": 0.9091880341880342,
+            "support": 936
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.07258160866164276,
+        "recall_disparity": 0.07258160866164276
+    }
+}

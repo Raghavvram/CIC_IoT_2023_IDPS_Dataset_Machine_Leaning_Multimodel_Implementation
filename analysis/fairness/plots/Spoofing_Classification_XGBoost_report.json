@@ -1,0 +1,35 @@
+{
+    "model_name": "Spoofing_Classification_XGBoost",
+    "overall_metrics": {
+        "accuracy": 0.9257478632478633,
+        "macro_recall": 0.9247268604411462,
+        "macro_precision": 0.9263503687396175,
+        "macro_f1": 0.9253711609418087,
+        "weighted_recall": 0.9257478632478633,
+        "weighted_f1": 0.9256770545437176
+    },
+    "per_class_metrics": {
+        "DNS_Spoofing": {
+            "true_positive_rate": 0.9424242424242424,
+            "true_negative_rate": 0.9070294784580499,
+            "false_positive_rate": 0.09297052154195011,
+            "false_negative_rate": 0.05757575757575758,
+            "precision": 0.9192118226600985,
+            "recall": 0.9424242424242424,
+            "support": 990
+        },
+        "MITM-ArpSpoofing": {
+            "true_positive_rate": 0.9070294784580499,
+            "true_negative_rate": 0.9424242424242424,
+            "false_positive_rate": 0.05757575757575758,
+            "false_negative_rate": 0.09297052154195011,
+            "precision": 0.9334889148191365,
+            "recall": 0.9070294784580499,
+            "support": 882
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.035394763966192455,
+        "recall_disparity": 0.035394763966192455
+    }
+}

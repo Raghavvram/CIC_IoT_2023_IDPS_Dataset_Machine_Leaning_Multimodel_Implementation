@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Client Server Web Attacks
+Generated: 2025-11-05 07:30:28
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.325682
+  2. rst_count: 0.160946
+  3. covariance: 0.094197
+  4. flow_duration: 0.091199
+  5. srate: 0.084889
+  6. std: 0.080443
+  7. variance: 0.052607
+  8. syn_count: 0.040277
+  9. number: 0.037178
+  10. ack_flag_number: 0.018336
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.891862
+  2. number: 0.025152
+  3. rst_count: 0.016377
+  4. variance: 0.009440
+  5. flow_duration: 0.008804
+  6. syn_count: 0.007875
+  7. srate: 0.007238
+  8. https: 0.006475
+  9. std: 0.006210
+  10. covariance: 0.005994
+

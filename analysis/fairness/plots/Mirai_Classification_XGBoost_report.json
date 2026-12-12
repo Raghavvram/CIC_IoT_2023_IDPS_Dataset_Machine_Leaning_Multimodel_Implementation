@@ -1,0 +1,44 @@
+{
+    "model_name": "Mirai_Classification_XGBoost",
+    "overall_metrics": {
+        "accuracy": 0.9996661101836394,
+        "macro_recall": 0.9996763754045307,
+        "macro_precision": 0.9996639784946236,
+        "macro_f1": 0.9996700136362252,
+        "weighted_recall": 0.9996661101836394,
+        "weighted_f1": 0.9996661132911148
+    },
+    "per_class_metrics": {
+        "Mirai-greeth_flood": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 0.9995009980039921,
+            "false_positive_rate": 0.000499001996007984,
+            "false_negative_rate": 0.0,
+            "precision": 0.998991935483871,
+            "recall": 1.0,
+            "support": 991
+        },
+        "Mirai-greip_flood": {
+            "true_positive_rate": 0.9990291262135922,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.000970873786407767,
+            "precision": 1.0,
+            "recall": 0.9990291262135922,
+            "support": 1030
+        },
+        "Mirai-udpplain": {
+            "true_positive_rate": 1.0,
+            "true_negative_rate": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 974
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.000970873786407811,
+        "recall_disparity": 0.000970873786407811
+    }
+}

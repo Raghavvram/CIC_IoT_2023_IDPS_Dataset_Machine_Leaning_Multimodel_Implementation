@@ -1,0 +1,19 @@
+[
+    "rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "psh_flag_number",
+    "ece_flag_number",
+    "fin_count",
+    "http",
+    "https",
+    "irc",
+    "tcp",
+    "udp",
+    "dhcp",
+    "icmp",
+    "ipv",
+    "iat",
+    "number",
+    "weight"
+]

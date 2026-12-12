@@ -1,0 +1,65 @@
+XAI Analysis Summary Report
+Dataset: Host Discovery
+Generated: 2025-11-05 08:41:02
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.176184
+  2. flow_duration: 0.082568
+  3. duration: 0.076180
+  4. magnitude: 0.057596
+  5. avg: 0.049859
+  6. tot_size: 0.048613
+  7. max: 0.045798
+  8. covariance: 0.039965
+  9. tot_sum: 0.033915
+  10. srate: 0.033850
+
+- Top 10 Important Features (SHAP):
+  1. header_length: 0.031133
+  2. flow_duration: 0.031133
+  3. icmp: 0.020240
+  4. ipv: 0.020240
+  5. ack_flag_number: 0.016483
+  6. psh_flag_number: 0.016483
+  7. rst_flag_number: 0.016233
+  8. syn_flag_number: 0.016233
+  9. max: 0.014968
+  10. min: 0.014968
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.362810
+  2. tot_sum: 0.252313
+  3. ack_count: 0.069977
+  4. flow_duration: 0.052350
+  5. syn_flag_number: 0.040979
+  6. duration: 0.023558
+  7. syn_count: 0.016251
+  8. http: 0.015538
+  9. tcp: 0.014071
+  10. rst_count: 0.014065
+
+- Top 10 Important Features (SHAP):
+  1. duration: 0.005665
+  2. protocol_type: 0.005665
+  3. std: 0.004741
+  4. avg: 0.004741
+  5. dhcp: 0.004234
+  6. arp: 0.004234
+  7. telnet: 0.003355
+  8. smtp: 0.003355
+  9. icmp: 0.002370
+  10. ipv: 0.002370
+

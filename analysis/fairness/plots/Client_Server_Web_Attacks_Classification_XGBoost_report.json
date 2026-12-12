@@ -1,0 +1,35 @@
+{
+    "model_name": "Client_Server_Web_Attacks_Classification_XGBoost",
+    "overall_metrics": {
+        "accuracy": 0.9774436090225563,
+        "macro_recall": 0.9769002801672557,
+        "macro_precision": 0.9788050885960926,
+        "macro_f1": 0.9773955379257677,
+        "weighted_recall": 0.9774436090225563,
+        "weighted_f1": 0.9774211410099269
+    },
+    "per_class_metrics": {
+        "BrowserHijacking": {
+            "true_positive_rate": 0.9547790339157246,
+            "true_negative_rate": 0.9990215264187867,
+            "false_positive_rate": 0.0009784735812133072,
+            "false_negative_rate": 0.045220966084275435,
+            "precision": 0.9989247311827957,
+            "recall": 0.9547790339157246,
+            "support": 973
+        },
+        "Uploading_Attack": {
+            "true_positive_rate": 0.9990215264187867,
+            "true_negative_rate": 0.9547790339157246,
+            "false_positive_rate": 0.045220966084275435,
+            "false_negative_rate": 0.0009784735812133072,
+            "precision": 0.9586854460093897,
+            "recall": 0.9990215264187867,
+            "support": 1022
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.044242492503062114,
+        "recall_disparity": 0.044242492503062114
+    }
+}

@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Service Os Discovery
+Generated: 2025-11-05 07:29:14
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.402782
+  2. flow_duration: 0.088532
+  3. header_length: 0.079153
+  4. rst_count: 0.072469
+  5. weight: 0.069973
+  6. rate: 0.065078
+  7. variance: 0.047230
+  8. duration: 0.045589
+  9. avg: 0.043715
+  10. std: 0.040164
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.531041
+  2. weight: 0.259216
+  3. rst_count: 0.062358
+  4. header_length: 0.024876
+  5. flow_duration: 0.022752
+  6. rate: 0.018053
+  7. syn_count: 0.014707
+  8. http: 0.011633
+  9. ack_flag_number: 0.010851
+  10. duration: 0.009770
+

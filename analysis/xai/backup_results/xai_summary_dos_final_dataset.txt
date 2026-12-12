@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Dos Final Dataset
+Generated: 2025-11-05 07:28:49
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.320785
+  2. syn_count: 0.190950
+  3. tcp: 0.120324
+  4. udp: 0.103353
+  5. rst_count: 0.076707
+  6. header_length: 0.062713
+  7. tot_sum: 0.056814
+  8. max: 0.033250
+  9. std: 0.024031
+  10. http: 0.007428
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. tcp: 0.506834
+  2. rst_count: 0.239542
+  3. iat: 0.075187
+  4. max: 0.074864
+  5. syn_count: 0.070992
+  6. tot_sum: 0.016597
+  7. udp: 0.009908
+  8. weight: 0.005199
+  9. duration: 0.000405
+  10. header_length: 0.000253
+

@@ -1,0 +1,65 @@
+XAI Analysis Summary Report
+Dataset: Service Os Discovery
+Generated: 2025-11-05 08:42:49
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.219325
+  2. flow_duration: 0.062387
+  3. rate: 0.054693
+  4. srate: 0.054197
+  5. header_length: 0.050822
+  6. duration: 0.048608
+  7. tot_sum: 0.041581
+  8. rst_count: 0.040459
+  9. avg: 0.032367
+  10. magnitude: 0.031517
+
+- Top 10 Important Features (SHAP):
+  1. ipv: 0.035597
+  2. icmp: 0.035597
+  3. psh_flag_number: 0.015678
+  4. ack_flag_number: 0.015678
+  5. rst_flag_number: 0.014783
+  6. syn_flag_number: 0.014783
+  7. flow_duration: 0.011503
+  8. header_length: 0.011503
+  9. duration: 0.010814
+  10. protocol_type: 0.010814
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.342756
+  2. udp: 0.070195
+  3. header_length: 0.046175
+  4. tot_size: 0.040188
+  5. flow_duration: 0.039127
+  6. tot_sum: 0.037392
+  7. rst_count: 0.036791
+  8. rate: 0.033285
+  9. urg_count: 0.032758
+  10. ack_count: 0.031145
+
+- Top 10 Important Features (SHAP):
+  1. header_length: 0.061671
+  2. flow_duration: 0.061671
+  3. icmp: 0.053942
+  4. ipv: 0.053942
+  5. min: 0.045570
+  6. max: 0.045570
+  7. syn_flag_number: 0.038080
+  8. rst_flag_number: 0.038080
+  9. protocol_type: 0.028189
+  10. duration: 0.028189
+

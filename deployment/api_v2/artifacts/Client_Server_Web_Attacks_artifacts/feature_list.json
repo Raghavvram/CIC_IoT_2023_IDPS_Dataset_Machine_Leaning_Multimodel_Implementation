@@ -1,0 +1,21 @@
+[
+    "flow_duration",
+    "rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "ack_count",
+    "urg_count",
+    "rst_count",
+    "http",
+    "https",
+    "telnet",
+    "ssh",
+    "dhcp",
+    "llc",
+    "tot_size",
+    "iat",
+    "number"
+]

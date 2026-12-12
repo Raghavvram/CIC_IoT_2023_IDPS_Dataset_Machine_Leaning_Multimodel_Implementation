@@ -1,0 +1,65 @@
+XAI Analysis Summary Report
+Dataset: Client Server Web Attacks
+Generated: 2025-11-05 08:47:14
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.210842
+  2. header_length: 0.081130
+  3. rst_count: 0.063049
+  4. urg_count: 0.060261
+  5. max: 0.051048
+  6. flow_duration: 0.047179
+  7. tot_sum: 0.039531
+  8. covariance: 0.038838
+  9. std: 0.037979
+  10. tot_size: 0.037255
+
+- Top 10 Important Features (SHAP):
+  1. rst_flag_number: 0.034606
+  2. syn_flag_number: 0.034606
+  3. header_length: 0.028762
+  4. flow_duration: 0.028762
+  5. protocol_type: 0.028531
+  6. duration: 0.028531
+  7. ack_flag_number: 0.024011
+  8. psh_flag_number: 0.024011
+  9. max: 0.015724
+  10. min: 0.015724
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.397756
+  2. tot_sum: 0.199194
+  3. header_length: 0.045662
+  4. ack_count: 0.032360
+  5. arp: 0.031604
+  6. variance: 0.027166
+  7. flow_duration: 0.022744
+  8. covariance: 0.020408
+  9. urg_count: 0.019123
+  10. rst_count: 0.018542
+
+- Top 10 Important Features (SHAP):
+  1. duration: 0.057604
+  2. protocol_type: 0.057604
+  3. max: 0.053310
+  4. min: 0.053310
+  5. flow_duration: 0.026863
+  6. header_length: 0.026863
+  7. drate: 0.016687
+  8. fin_flag_number: 0.016687
+  9. avg: 0.013192
+  10. std: 0.013192
+

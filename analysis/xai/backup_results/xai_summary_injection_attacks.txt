@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Injection Attacks
+Generated: 2025-11-05 07:29:46
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.314569
+  2. flow_duration: 0.080005
+  3. header_length: 0.079408
+  4. magnitude: 0.067891
+  5. ack_count: 0.064804
+  6. srate: 0.064488
+  7. duration: 0.063872
+  8. std: 0.055720
+  9. syn_count: 0.045076
+  10. variance: 0.043858
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.823633
+  2. ack_count: 0.048960
+  3. http: 0.039210
+  4. header_length: 0.011510
+  5. flow_duration: 0.008762
+  6. syn_count: 0.008029
+  7. variance: 0.007183
+  8. srate: 0.006801
+  9. duration: 0.006656
+  10. magnitude: 0.006044
+

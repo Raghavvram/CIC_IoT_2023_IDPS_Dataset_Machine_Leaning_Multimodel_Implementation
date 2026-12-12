@@ -1,0 +1,65 @@
+XAI Analysis Summary Report
+Dataset: Dos Final Dataset
+Generated: 2025-11-05 08:34:28
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.216296
+  2. syn_count: 0.132245
+  3. syn_flag_number: 0.087035
+  4. tcp: 0.068115
+  5. udp: 0.062693
+  6. header_length: 0.055492
+  7. rst_count: 0.050208
+  8. min: 0.045073
+  9. tot_size: 0.037214
+  10. tot_sum: 0.035839
+
+- Top 10 Important Features (SHAP):
+  1. tot_sum: 0.029990
+  2. fin_flag_number: 0.023770
+  3. srate: 0.015583
+  4. drate: 0.015195
+  5. max: 0.014873
+  6. http: 0.014329
+  7. min: 0.013597
+  8. weight: 0.012254
+  9. smtp: 0.009971
+  10. rate: 0.007008
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. tcp: 0.313502
+  2. syn_flag_number: 0.254834
+  3. rst_count: 0.235593
+  4. iat: 0.127504
+  5. min: 0.016015
+  6. syn_count: 0.012593
+  7. max: 0.008653
+  8. ack_flag_number: 0.007075
+  9. udp: 0.004823
+  10. avg: 0.004578
+
+- Top 10 Important Features (SHAP):
+  1. tot_sum: 0.083088
+  2. max: 0.042632
+  3. min: 0.014777
+  4. weight: 0.009664
+  5. magnitude: 0.001865
+  6. rst_flag_number: 0.001179
+  7. grouplabel: 0.000953
+  8. protocol_type: 0.000893
+  9. udp: 0.000000
+  10. dhcp: 0.000000
+

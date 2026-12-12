@@ -1,0 +1,22 @@
+[
+    "flow_duration",
+    "duration",
+    "srate",
+    "rst_flag_number",
+    "ece_flag_number",
+    "ack_count",
+    "syn_count",
+    "urg_count",
+    "http",
+    "https",
+    "dns",
+    "telnet",
+    "tcp",
+    "dhcp",
+    "arp",
+    "llc",
+    "max",
+    "iat",
+    "number",
+    "magnitude"
+]

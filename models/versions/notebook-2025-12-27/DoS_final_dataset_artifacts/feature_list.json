@@ -1,0 +1,18 @@
+[
+    "duration",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "syn_count",
+    "fin_count",
+    "tcp",
+    "tot_sum",
+    "max",
+    "iat",
+    "radius",
+    "weight",
+    "magnitude"
+]

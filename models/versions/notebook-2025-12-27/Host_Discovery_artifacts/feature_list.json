@@ -1,0 +1,22 @@
+[
+    "flow_duration",
+    "header_length",
+    "duration",
+    "rate",
+    "syn_flag_number",
+    "rst_flag_number",
+    "ack_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "urg_count",
+    "rst_count",
+    "https",
+    "dns",
+    "arp",
+    "icmp",
+    "llc",
+    "tot_sum",
+    "tot_size",
+    "iat",
+    "variance"
+]

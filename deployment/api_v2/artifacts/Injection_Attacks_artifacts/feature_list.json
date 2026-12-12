@@ -1,0 +1,21 @@
+[
+    "flow_duration",
+    "protocol_type",
+    "duration",
+    "srate",
+    "drate",
+    "fin_flag_number",
+    "ack_count",
+    "syn_count",
+    "http",
+    "https",
+    "dns",
+    "telnet",
+    "arp",
+    "llc",
+    "tot_size",
+    "iat",
+    "number",
+    "covariance",
+    "weight"
+]

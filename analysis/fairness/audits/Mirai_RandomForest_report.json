@@ -1,0 +1,144 @@
+{
+  "dataset": "Mirai",
+  "model": "RandomForest",
+  "timestamp": "2025-11-01T15:42:21.239925",
+  "classes_audited": [
+    "Mirai-greeth_flood",
+    "Mirai-greip_flood",
+    "Mirai-udpplain"
+  ],
+  "audit_details": {
+    "Mirai-greeth_flood": {
+      "Q2": {
+        "tpr": 0.0,
+        "fpr": 1.0,
+        "tnr": 0.0,
+        "fnr": 1.0,
+        "precision": 0.0,
+        "npv": 0.0,
+        "accuracy": 0.0,
+        "tp": 0.0,
+        "tn": 0.0,
+        "fp": 485.0,
+        "fn": 520.0,
+        "count": 1472.0
+      },
+      "Q3": {
+        "tpr": 0.0,
+        "fpr": 1.0,
+        "tnr": 0.0,
+        "fnr": 1.0,
+        "precision": 0.0,
+        "npv": 0.0,
+        "accuracy": 0.0,
+        "tp": 0.0,
+        "tn": 0.0,
+        "fp": 271.0,
+        "fn": 258.0,
+        "count": 770.0
+      },
+      "Q4": {
+        "tpr": 0.0,
+        "fpr": 1.0,
+        "tnr": 0.0,
+        "fnr": 1.0,
+        "precision": 0.0,
+        "npv": 0.0,
+        "accuracy": 0.0,
+        "tp": 0.0,
+        "tn": 0.0,
+        "fp": 274.0,
+        "fn": 213.0,
+        "count": 753.0
+      }
+    },
+    "Mirai-greip_flood": {
+      "Q2": {
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "fnr": 0.0,
+        "precision": 1.0,
+        "npv": 1.0,
+        "accuracy": 1.0,
+        "tp": 485.0,
+        "tn": 520.0,
+        "fp": 0.0,
+        "fn": 0.0,
+        "count": 1472.0
+      },
+      "Q3": {
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "fnr": 0.0,
+        "precision": 1.0,
+        "npv": 1.0,
+        "accuracy": 1.0,
+        "tp": 271.0,
+        "tn": 258.0,
+        "fp": 0.0,
+        "fn": 0.0,
+        "count": 770.0
+      },
+      "Q4": {
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "fnr": 0.0,
+        "precision": 1.0,
+        "npv": 1.0,
+        "accuracy": 1.0,
+        "tp": 274.0,
+        "tn": 213.0,
+        "fp": 0.0,
+        "fn": 0.0,
+        "count": 753.0
+      }
+    },
+    "Mirai-udpplain": {
+      "Q2": {
+        "tpr": 0.0,
+        "fpr": 0.48258706467661694,
+        "tnr": 0.5174129353233831,
+        "fnr": 0.0,
+        "precision": 0.0,
+        "npv": 1.0,
+        "accuracy": 0.5174129353233831,
+        "tp": 0.0,
+        "tn": 520.0,
+        "fp": 485.0,
+        "fn": 0.0,
+        "count": 1472.0
+      },
+      "Q3": {
+        "tpr": 0.0,
+        "fpr": 0.5122873345935728,
+        "tnr": 0.4877126654064272,
+        "fnr": 0.0,
+        "precision": 0.0,
+        "npv": 1.0,
+        "accuracy": 0.4877126654064272,
+        "tp": 0.0,
+        "tn": 258.0,
+        "fp": 271.0,
+        "fn": 0.0,
+        "count": 770.0
+      },
+      "Q4": {
+        "tpr": 0.0,
+        "fpr": 0.5626283367556468,
+        "tnr": 0.43737166324435317,
+        "fnr": 0.0,
+        "precision": 0.0,
+        "npv": 1.0,
+        "accuracy": 0.43737166324435317,
+        "tp": 0.0,
+        "tn": 213.0,
+        "fp": 274.0,
+        "fn": 0.0,
+        "count": 753.0
+      }
+    }
+  }
+}

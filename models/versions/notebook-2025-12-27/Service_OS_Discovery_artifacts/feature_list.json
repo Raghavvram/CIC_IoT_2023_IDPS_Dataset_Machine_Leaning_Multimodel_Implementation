@@ -1,0 +1,19 @@
+[
+    "flow_duration",
+    "protocol_type",
+    "duration",
+    "rate",
+    "srate",
+    "rst_flag_number",
+    "ack_flag_number",
+    "urg_count",
+    "rst_count",
+    "telnet",
+    "tcp",
+    "icmp",
+    "avg",
+    "iat",
+    "number",
+    "radius",
+    "variance"
+]

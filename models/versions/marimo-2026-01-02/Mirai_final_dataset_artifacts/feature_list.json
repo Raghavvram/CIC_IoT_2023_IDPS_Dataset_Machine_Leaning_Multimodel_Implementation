@@ -1,0 +1,22 @@
+[
+    "header_length",
+    "duration",
+    "fin_flag_number",
+    "syn_flag_number",
+    "cwr_flag_number",
+    "syn_count",
+    "dns",
+    "irc",
+    "ipv",
+    "llc",
+    "tot_sum",
+    "max",
+    "avg",
+    "tot_size",
+    "iat",
+    "number",
+    "radius",
+    "covariance",
+    "weight",
+    "magnitude"
+]

@@ -1,0 +1,35 @@
+{
+    "model_name": "Host_Discovery_Classification_RandomForest",
+    "overall_metrics": {
+        "accuracy": 0.9824032176973353,
+        "macro_recall": 0.9827795023514461,
+        "macro_precision": 0.9824397587925066,
+        "macro_f1": 0.9824006552826475,
+        "weighted_recall": 0.9824032176973353,
+        "weighted_f1": 0.9824063139484165
+    },
+    "per_class_metrics": {
+        "Recon-HostDiscovery": {
+            "true_positive_rate": 0.9686581782566112,
+            "true_negative_rate": 0.996900826446281,
+            "false_positive_rate": 0.0030991735537190084,
+            "false_negative_rate": 0.031341821743388835,
+            "precision": 0.9969758064516129,
+            "recall": 0.9686581782566112,
+            "support": 1021
+        },
+        "Recon-PingSweep": {
+            "true_positive_rate": 0.996900826446281,
+            "true_negative_rate": 0.9686581782566112,
+            "false_positive_rate": 0.031341821743388835,
+            "false_negative_rate": 0.0030991735537190084,
+            "precision": 0.9679037111334002,
+            "recall": 0.996900826446281,
+            "support": 968
+        }
+    },
+    "fairness_disparity": {
+        "tpr_disparity": 0.028242648189669817,
+        "recall_disparity": 0.028242648189669817
+    }
+}

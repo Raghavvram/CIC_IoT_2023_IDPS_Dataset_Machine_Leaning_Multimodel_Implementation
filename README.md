@@ -15,7 +15,20 @@ idps/
 ├── pre_processed_dataset/      # Datasets with PSO (Particle Swarm Optimization) selected features
 ├── notebooks/                  # Interactive Jupyter notebooks for analysis and model training
 ├── scripts/                    # Standalone Python scripts for ETL, preprocessing, and training
+├── marimo/                     # Marimo notebook-style pipeline scripts (pipeline/ and optimization/)
+├── analysis/                   # Explainability (xAI/SHAP/LIME/fairness/dtreeviz) scripts and outputs
+│   ├── scripts/                #   Standalone analysis scripts
+│   ├── shap/                   #   SHAP notebooks, playground runs and figures
+│   ├── shapash/                #   SHAPASH integration and reports
+│   ├── xai/                    #   Modern xAI script and saved result sets
+│   ├── fairness/               #   Fairness audit reports and plots
+│   └── dtreeviz/               #   Decision-tree visualisations
+├── deployment/                 # FastAPI inference services + Docker images
+│   ├── api_v1/                 #   Original API (Python 3.10) with its own artifacts
+│   └── api_v2/                 #   Updated API (Python 3.11) with its own artifacts
+├── clients/                    # Example API clients (ids_client)
 ├── models/                     # Trained model artifacts (.pkl, .joblib, feature lists, scalers)
+│   └── versions/               #   Alternate artifact generations (notebook/ and marimo/ runs)
 ├── logs/                       # Training logs and AutoML leaderboard outputs
 ├── requirements.txt            # Python dependencies for the environment
 └── README.md                   # Project documentation and organization guide
@@ -180,9 +193,31 @@ Datasets produced by Particle Swarm Optimization (`zoofs.ParticleSwarmOptimizati
 * `Artificats.zip`: The archive containing trained models for all attack groups.
 * `Artificats/` (extracted): Subdirectories for each attack family (`model.pkl`, `scaler.pkl`, `target_encoder.pkl`, `feature_list.json`).
 * `classification_artifacts.joblib`: Serialized artifacts output by `automlplforidps`.
+* `versions/`: Alternate artifact generations kept for traceability:
+  * `notebook-2025-12-27/`: Artifacts exported by the notebooks in `idps/notebook/`.
+  * `marimo-2026-01-02/`: Artifacts exported by the Marimo pipeline scripts.
 *(Convenience symlinks `artifacts` and `Artificats` at project root preserve compatibility).*
 
-### 7. `logs/` — Execution Outputs
+### 7. `marimo/` — Marimo Pipeline Scripts
+* `pipeline/`: Marimo notebook scripts for the end-to-end pipeline (`Master_File*`, `MAIN_very_NEW`, `Main_Zmain`, `Default_parallel_gpu`, `Plots`).
+* `optimization/`: Multi-objective PSO / FOMO experiment scripts (`Master_File_multi_object_pso.py`, `Master_File_mopso_fomo.py`, `inspect_pyfomo.py`, `verify_fomo.py`).
+
+### 8. `analysis/` — Explainability & Fairness
+* `scripts/`: Standalone SHAP, LIME, fairness-auditing and dtreeviz scripts.
+* `shap/`: SHAP notebook runs (`notebook_runs/`), notebook output trees (`notebook_outputs/`) and playground outputs (`playground_outputs/`).
+* `shapash/`: SHAPASH integration script and generated reports.
+* `xai/`: Modern xAI script (`output_script_modern_xai.py`) plus `results/` and `backup_results/`.
+* `fairness/`: Fairness audit reports (`audits/`) and plots (`plots/`, `plots_test/`).
+* `dtreeviz/`: Decision-tree visualisations (`decision_boundaries/`, `feature_space/`, `trees/`, `_hhhj_/`).
+* `requirements-analysis.txt`: Dependencies specific to the analysis scripts.
+
+### 9. `deployment/` — FastAPI Inference Services
+* `api_v1/`: Original API (`app/main.py`, `inference.py`, `schemas.py`) on Python 3.10 with its own `artifacts/`.
+* `api_v2/`: Updated API on Python 3.11 with a revised schema and its own `artifacts/`.
+* Each service folder contains its own `Dockerfile`, `.dockerignore` and `requirements.txt`.
+* `clients/ids_client/`: Example client (`ids_client.py`), its requirements, and the preserved original git history (`git-history/`).
+
+### 10. `logs/` — Execution Outputs
 * `autosklearn-web-output.txt`: Auto-Sklearn optimization log and classification report.
 
 ---

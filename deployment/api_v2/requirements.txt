@@ -1,0 +1,13 @@
+# FastAPI web server
+fastapi==0.115.2
+uvicorn==0.30.6
+
+# Core data manipulation and ML libraries
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+scipy==1.14.1
+joblib
+
+# Required for loading the trained XGBoost models
+xgboost

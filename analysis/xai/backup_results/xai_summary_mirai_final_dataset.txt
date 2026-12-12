@@ -1,0 +1,41 @@
+XAI Analysis Summary Report
+Dataset: Mirai Final Dataset
+Generated: 2025-11-05 07:28:55
+======================================================================
+
+XAI TOOLS ENABLED:
+- SHAP: Yes
+- InterpretML: Yes
+- DALEX: No
+
+MODEL EVALUATIONS:
+
+RandomForest:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. iat: 0.416364
+  2. max: 0.320167
+  3. udp: 0.184934
+  4. protocol_type: 0.065524
+  5. covariance: 0.007256
+  6. rst_count: 0.001592
+  7. weight: 0.001191
+  8. urg_count: 0.001044
+  9. number: 0.000995
+  10. ack_count: 0.000877
+
+
+XGBoost:
+--------------------------------------------------
+- Top 10 Important Features (Built-in):
+  1. udp: 0.711814
+  2. max: 0.157835
+  3. iat: 0.106641
+  4. rst_count: 0.011775
+  5. weight: 0.007325
+  6. urg_count: 0.001603
+  7. covariance: 0.001320
+  8. number: 0.000816
+  9. ack_count: 0.000617
+  10. protocol_type: 0.000254
+
